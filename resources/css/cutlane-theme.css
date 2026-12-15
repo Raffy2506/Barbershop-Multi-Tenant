@@ -1,0 +1,59 @@
+/* Cutlane v14: semantic theme tokens. Fixed artwork and QR contrast are intentionally excluded. */
+:root {
+    --cl-surface: #ffffff;
+    --cl-canvas: #f4f3ef;
+    --cl-ink: #20211f;
+    --cl-muted: #656760;
+    --cl-line: #dadcd4;
+    --cl-control: #a8afa5;
+    --cl-accent: #283d32;
+    --cl-focus: #64816a;
+    --cl-brand-fill: #283d32;
+    --cl-brand-hover: #1d2f25;
+    --cl-on-brand: #ffffff;
+    --cl-footer: #20211f;
+    --cl-selected: #e7ece4;
+    --cl-subtle: #eeefe9;
+    --cl-hover: #fafaf7;
+    --cl-art-fallback: #e6e9e1;
+    --cl-track: #e4e7df;
+    --cl-caption: #ffffffed;
+    --cl-success-bg: #e1eee6;
+    --cl-success: #26734d;
+    --cl-warning-bg: #f4ebd8;
+    --cl-warning: #80520b;
+    --cl-danger-bg: #f5e2df;
+    --cl-danger: #a73430;
+    --cl-danger-fill: #a73430;
+    --cl-danger-line: #b53632;
+    --cl-notice-bg: #e8ede6;
+}
+html.dark {
+    --cl-surface: #1d231f;
+    --cl-canvas: #151a17;
+    --cl-ink: #edf0e9;
+    --cl-muted: #b0baaf;
+    --cl-line: #39443b;
+    --cl-control: #708074;
+    --cl-accent: #b6d0b6;
+    --cl-focus: #a9cca8;
+    --cl-brand-fill: #344e40;
+    --cl-brand-hover: #3e5b4a;
+    --cl-on-brand: #ffffff;
+    --cl-footer: #101511;
+    --cl-selected: #293c30;
+    --cl-subtle: #262e28;
+    --cl-hover: #242e27;
+    --cl-art-fallback: #2a372e;
+    --cl-track: #344039;
+    --cl-caption: #1d231fed;
+    --cl-success-bg: #20392b;
+    --cl-success: #9eddb4;
+    --cl-warning-bg: #3a3020;
+    --cl-warning: #f0ca8b;
+    --cl-danger-bg: #3b2525;
+    --cl-danger: #ffb1a9;
+    --cl-danger-fill: #963d38;
+    --cl-danger-line: #e58a82;
+    --cl-notice-bg: #293c30;
+}

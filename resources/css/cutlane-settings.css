@@ -1,0 +1,113 @@
+/* Cutlane account workspace, independent of the legacy AppLayout and its theme. */
+.cl.cl-settings {
+    --background:var(--cl-surface); --foreground:var(--cl-ink); --card:var(--cl-surface); --card-foreground:var(--cl-ink);
+    --popover:var(--cl-surface); --popover-foreground:var(--cl-ink); --primary:var(--cl-brand-fill); --primary-foreground:var(--cl-on-brand);
+    --secondary:var(--cl-subtle); --secondary-foreground:var(--cl-ink); --muted-foreground:var(--cl-muted);
+    --accent:var(--cl-selected); --accent-foreground:var(--cl-accent); --destructive:var(--cl-danger-fill); --destructive-foreground:var(--cl-on-brand);
+    --border:var(--cl-line); --input:var(--cl-control); --ring:var(--cl-focus);
+    font-family:'Plus Jakarta Sans Variable','Plus Jakarta Sans',Arial,sans-serif;
+    background:var(--cl-canvas); color:var(--cl-ink); color-scheme:inherit;
+}
+.cl-settings svg { width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;stroke-linejoin:miter;flex:none; }
+.cl-setting-header {height:76px;background:var(--cl-surface);border-bottom:1px solid var(--cl-line);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(20px,4vw,64px);}
+.cl-setting-header-right {display:flex;align-items:center;gap:24px;}
+.cl-setting-return {display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;}
+.cl-setting-return:hover,.cl-setting-link:hover {text-decoration:underline;text-underline-offset:4px;}
+.cl-setting-frame {display:grid;grid-template-columns:264px minmax(0,1fr);min-height:calc(100svh - 76px);}
+.cl-setting-sidebar {background:var(--cl-surface);border-right:1px solid var(--cl-line);padding:32px 18px;display:flex;flex-direction:column;gap:30px;}
+.cl-setting-account {display:flex;align-items:center;gap:12px;padding:0 10px 26px;border-bottom:1px solid var(--cl-line);min-width:0;}
+.cl-setting-account>div {min-width:0;overflow-wrap:anywhere;}
+.cl-setting-account strong {font-size:14px;line-height:1.35;display:block;}
+.cl-setting-account p {font-size:12px;color:var(--cl-muted);margin-top:4px;}
+.cl-setting-avatar {background:var(--cl-brand-fill);color:#fff;width:44px;height:44px;display:grid;place-items:center;font-size:15px;font-weight:700;flex:none;}
+.cl-setting-sidebar nav {display:grid;gap:5px;}
+.cl-setting-sidebar nav a {display:flex;align-items:center;gap:12px;padding:14px 10px;border-left:2px solid transparent;min-width:0;transition:background .16s;}
+.cl-setting-sidebar nav a>span {flex:1;min-width:0;}
+.cl-setting-sidebar nav a strong,.cl-setting-sidebar nav a small {display:block;}
+.cl-setting-sidebar nav a small {font-size:11px;color:var(--cl-muted);margin-top:2px;}
+.cl-setting-sidebar nav a[aria-current=page] {background:var(--cl-notice-bg);border-left-color:var(--cl-accent);color:var(--cl-accent);}
+.cl-setting-sidebar nav a:hover {background:var(--cl-canvas);}
+.cl-setting-sidebar nav a .cl-setting-chevron {width:14px;height:14px;}
+.cl-setting-sidebar-end {margin-top:auto;display:grid;gap:12px;padding:20px 10px 0;border-top:1px solid var(--cl-line);}
+.cl-setting-sidebar-end a {display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--cl-muted);}
+.cl-setting-main {padding:clamp(28px,4.2vw,64px);min-width:0;width:100%;max-width:1500px;margin-inline:auto;}
+.cl-setting-intro {margin-bottom:32px;}
+.cl-setting-intro .cl-setting-breadcrumb {font-size:12px;color:var(--cl-muted);margin-bottom:18px;display:flex;gap:9px;}
+.cl-setting-intro h1 {font-size:clamp(34px,4vw,54px);letter-spacing:-.055em;}
+.cl-setting-intro>p:last-child {margin-top:12px;color:var(--cl-muted);max-width:620px;}
+.cl-setting-content {display:grid;gap:24px;min-width:0;}
+.cl-setting-profile {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start;gap:24px;}
+.cl-setting-panel,.cl-setting-identity {background:var(--cl-surface);border:1px solid var(--cl-line);min-width:0;}
+.cl-setting-panel-head {padding:24px 28px;border-bottom:1px solid var(--cl-line);}
+.cl-settings .cl-setting-panel h2,.cl-setting-identity h2,.cl-setting-dialog h2 {font-size:22px;letter-spacing:-.035em;line-height:1.25;}
+.cl-setting-panel-head p,.cl-setting-restricted p,.cl-setting-danger p {margin-top:8px;color:var(--cl-muted);font-size:13px;}
+.cl-setting-panel-body {padding:28px;min-width:0;}
+.cl-setting-fields {display:grid;gap:24px;}
+.cl-setting-fields input:not([type=hidden]),.cl-setting-dialog input:not([type=hidden]) {width:100%;height:48px;min-height:48px;border-color:var(--cl-control);box-shadow:none;}
+.cl-setting-fields input[aria-invalid=true] {border-color:var(--cl-danger-line);}
+.cl-setting-fields small {font-size:12px;}
+.cl-setting-panel-foot {display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 28px;border-top:1px solid var(--cl-line);}
+.cl-setting-panel-foot p {font-size:12px;color:var(--cl-muted);flex:1;}
+.cl-setting-panel-foot .cl-btn {flex-shrink:0;}
+.cl-setting-identity {border-top:3px solid var(--cl-accent);padding:28px;}
+.cl-setting-identity-top {border-bottom:1px solid var(--cl-line);padding-bottom:22px;overflow-wrap:anywhere;}
+.cl-setting-avatar.large {width:68px;height:68px;font-size:24px;margin-bottom:20px;}
+.cl-setting-identity-top p {color:var(--cl-muted);margin-top:6px;font-size:13px;}
+.cl-setting-identity dl {margin:0 0 22px;}
+.cl-setting-identity dl>div {display:flex;justify-content:space-between;gap:10px;padding:15px 0;border-bottom:1px solid var(--cl-line);font-size:12px;}
+.cl-setting-identity dt {color:var(--cl-muted);}
+.cl-setting-identity dd {font-weight:600;margin:0;text-align:right;color:var(--cl-accent);}
+.cl-setting-identity dd.unverified {color:var(--cl-warning);}
+.cl-setting-link {color:var(--cl-accent)!important;font-weight:600;font-size:13px;text-align:left;}
+.cl-setting-notice {background:var(--cl-notice-bg);border-left:3px solid var(--cl-accent);padding:14px 16px;display:grid;gap:6px;}
+.cl-setting-danger,.cl-setting-restricted {padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;}
+.cl-setting-danger {border-left:3px solid var(--cl-danger-line);}
+.cl-settings .danger-outline {background:var(--cl-surface);border-color:var(--cl-danger-line);color:var(--cl-danger)!important;flex-shrink:0;}
+.cl-settings .danger-outline:hover {background:var(--cl-danger-bg);}
+.cl-setting-dialog {width:min(520px,calc(100% - 32px));max-height:90dvh;overflow:auto;margin:auto;padding:0;background:var(--cl-surface);color:var(--cl-ink);border:1px solid var(--cl-line);}
+.cl-setting-dialog::backdrop {background:#17251f88;}
+.cl-setting-dialog .cl-setting-panel-foot {justify-content:flex-end;}
+.cl-setting-security-extra {padding:28px;}
+.cl-setting-security-extra header h2 {font-size:22px!important;margin-bottom:8px;}
+.cl-setting-password-fields {max-width:680px;}
+.cl-setting-password-fields input {padding-right:48px!important;}
+/* Existing security controls keep their functionality but inherit the same surfaces. */
+.cl-settings .bg-primary {background:var(--cl-brand-fill)!important;color:#fff!important;}
+.cl-settings .bg-secondary,.cl-settings .bg-muted {background:var(--cl-subtle)!important;color:var(--cl-accent);}
+.cl-settings .bg-background,.cl-settings .bg-card {background:var(--cl-surface)!important;color:var(--cl-ink);}
+.cl-settings .bg-destructive {background:var(--cl-danger-fill)!important;color:#fff!important;}
+.cl-settings .text-muted-foreground {color:var(--cl-muted)!important;}
+.cl-settings .text-foreground {color:var(--cl-ink)!important;}
+.cl-settings .text-destructive,.cl-settings .text-red-600,.cl-settings .text-red-500 {color:var(--cl-danger)!important;}
+.cl-settings button,.cl-settings input,.cl-settings [data-slot=card] {box-shadow:none;}
+.cl-settings button:focus-visible,.cl-settings a:focus-visible,.cl-settings input:focus-visible {outline:2px solid var(--cl-focus)!important;outline-offset:3px;}
+.cl-settings button.bg-primary,.cl-settings button.bg-secondary,.cl-settings button.bg-background,.cl-settings button.bg-destructive {min-height:44px;}
+.cl-settings [role=dialog] {max-height:90dvh;overflow:auto;width:min(100% - 32px, 520px);}
+.cl-setting-themes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.cl-setting-theme {display:flex;flex-direction:column;gap:12px;border:1px solid var(--cl-line);padding:12px;background:var(--cl-surface);text-align:left;min-width:0;transition:border .18s,background .18s;}
+.cl-setting-theme:hover,.cl-setting-theme.selected {border-color:var(--cl-accent);background:var(--cl-hover);}
+.cl-theme-preview {height:auto;aspect-ratio:16/10;display:grid;grid-template-columns:28% 1fr;grid-template-rows:22% 1fr;border:1px solid #c8cdc3;background:#f4f3ef;overflow:hidden;}
+.cl-theme-top {grid-column:1/-1;background:#fff;border-bottom:1px solid #dadcd4;}
+.cl-theme-side {background:#fff;border-right:1px solid #dadcd4;}
+.cl-theme-body {display:grid;align-content:center;gap:8px;padding:10%;}
+.cl-theme-body i {height:7px;background:#c5cfc2;display:block;}
+.cl-theme-body i:first-child {width:68%;background:#283d32;}
+.cl-theme-body i:last-child {width:55%;}
+.cl-theme-preview.dark {background:#20211f;}
+.cl-theme-preview.dark .cl-theme-top,.cl-theme-preview.dark .cl-theme-side {background:#283d32;border-color:#55695d;}
+.cl-theme-preview.dark .cl-theme-body i:first-child {background:#bfc9a8;}
+.cl-theme-preview.system .cl-theme-side {background:#283d32;}
+.cl-theme-caption {display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.cl-theme-check {height:18px;width:18px;border:1px solid var(--cl-control);display:grid;place-items:center;font-size:12px;}
+.cl-setting-theme.selected .cl-theme-check {background:var(--cl-brand-fill);color:white;border-color:var(--cl-accent);}
+.cl-setting-theme small {font-size:12px;color:var(--cl-muted);line-height:1.5;}
+.cl-setting-appearance-note {margin-top:24px!important;color:var(--cl-muted);font-size:13px;}
+@media(max-width:1120px){.cl-setting-profile{grid-template-columns:1fr;}.cl-setting-identity{max-width:none;}.cl-setting-frame{grid-template-columns:230px minmax(0,1fr);}}
+@media(max-width:760px){.cl-setting-header{height:auto;min-height:64px;gap:12px;padding:12px 18px;}.cl-setting-header-right{gap:12px;}.cl-setting-return span{font-size:12px;}.cl-setting-header-right .cl-btn{min-height:40px;padding:8px 10px;gap:6px;}.cl-setting-header-right .cl-btn svg{display:none;}.cl-setting-frame{display:block;}.cl-setting-sidebar{border-right:0;border-bottom:1px solid var(--cl-line);padding:18px;gap:16px;}.cl-setting-account{padding:0 0 14px;}.cl-setting-sidebar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;}.cl-setting-sidebar nav a{padding:12px 6px;gap:6px;border-left:0;border-bottom:2px solid transparent;font-size:12px;justify-content:center;}.cl-setting-sidebar nav a[aria-current=page]{border-bottom-color:var(--cl-accent);}.cl-setting-sidebar nav a>span{flex:none;}.cl-setting-sidebar nav a small,.cl-setting-sidebar nav a .cl-setting-chevron{display:none;}.cl-setting-sidebar nav a svg{width:16px;height:16px;}.cl-setting-sidebar-end{margin:0;padding:0;border:0;display:flex;justify-content:space-between;}.cl-setting-sidebar-end a{gap:8px;}.cl-setting-main{padding:28px 18px 48px;}.cl-setting-panel-head,.cl-setting-panel-body,.cl-setting-panel-foot,.cl-setting-security-extra,.cl-setting-identity,.cl-setting-danger,.cl-setting-restricted{padding:18px;}.cl-setting-panel-foot,.cl-setting-danger{align-items:stretch;flex-direction:column;}.cl-setting-panel-foot .cl-btn{justify-content:center;}.cl-setting-themes{grid-template-columns:1fr;}.cl-theme-preview{max-height:130px;}.cl-setting-dialog .cl-setting-panel-foot{flex-direction:row;}.cl-setting-dialog .cl-setting-panel-foot .cl-btn{flex:1;}.cl-settings [role=dialog]{max-height:85dvh;}}
+@media(max-width:370px){.cl-setting-return span{display:none;}.cl-setting-return{min-width:40px;min-height:40px;justify-content:center;}.cl-setting-sidebar nav a{gap:4px;}}
+@media(prefers-reduced-motion:reduce){.cl-settings *{transition:none!important;scroll-behavior:auto!important;}}
+
+/* Appearance miniatures intentionally show their own theme, regardless of the page theme. */
+html.dark .cl-setting-theme.selected .cl-theme-check{border-color:var(--cl-control)}
+html.dark .cl-settings [role=dialog]{color:var(--cl-ink);background:var(--cl-surface);border-color:var(--cl-line)}
+.cl-settings .cl-setting-dialog img[alt*="QR"],.cl-settings img[alt*="QR code"]{background:#fff;color-scheme:light;forced-color-adjust:none}
